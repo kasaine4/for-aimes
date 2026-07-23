@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Babyy ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:Arial, sans-serif;
+}
+
+.card{
+    background:white;
+    width:380px;
+    max-width:90%;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(255,255,255,0.8);
+    z-index:2;
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+.heart{
+    font-size:60px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    50%{
+        transform:scale(1.2);
+    }
+}
+
+
+#message{
+    text-align:left;
+    white-space:pre-line;
+    color:#444;
+    line-height:1.6;
+    margin-top:20px;
+}
+
+
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+
+button:hover{
+    transform:scale(1.1);
+}
+
+
+#secret{
+    display:none;
+    color:#555;
+    line-height:1.7;
+}
+
+
+.floating{
+    position:absolute;
+    bottom:-50px;
+    animation:float 6s linear infinite;
+    font-size:25px;
+}
+
+
+@keyframes float{
+
+0%{
+    transform:translateY(0);
+    opacity:1;
+}
+
+100%{
+    transform:translateY(-110vh);
+    opacity:0;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+<div class="heart">❤️</div>
+
+<h1>My Babyy ❤️</h1>
+
+
+<div id="message"></div>
+
+
+<button onclick="openLove()">
+Open My Secret Message 💌
+</button>
+
+
+<div id="secret">
+
+<hr>
+
+<h3>❤️ ACCESS GRANTED ❤️</h3>
+
+
+<p>
+Hello my babyy,
+</p>
+
+
+<p>
+I made this little program just for you.
+
+Not for school.
+Not for marks.
+
+Just because you mean so much to me.
+</p>
+
+
+<p>
+I know you're not feeling well right now,
+and I wish I could take away everything
+making you uncomfortable.
+</p>
+
+
+<p>
+Since I can't do that,
+I decided to use something I know...
+
+CODE.
+
+Every line here carries a little piece
+of my love for you.
+</p>
+
+
+<p>
+Your smile is my favourite notification.
+
+Your happiness is my favourite result.
+
+And you are my favourite person.
+</p>
+
+
+<p>
+Whenever you listen to
+<b>"Say You Won't Let Go" - James Arthur</b>,
+I hope you remember how special you are.
+</p>
+
+
+<p>
+Please rest.
+Drink water.
+Take care of yourself.
+
+I need my babyy feeling better ❤️
+</p>
+
+
+<h3>
+AIMES ❤️ NADYA FOR LIFE
+</h3>
+
+
+<p>
+No distance.
+No bad day.
+No sickness.
+
+Can change how much you mean to me.
+</p>
+
+
+<p>
+Created with love,
+
+<b>Nadya ❤️</b>
+
+<br><br>
+
+Version 1.0
+
+<br>
+
+Purpose:
+Making Aimes smile.
+</p>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+
+let text = `
+
+Booting Love.exe...
+
+Searching for someone special...
+
+██████████ 100%
+
+PERSON FOUND ❤️
+
+Name: Aimes
+
+Running heart scan...
+
+Beauty...............∞
+
+Kindness.............100%
+
+Smile................Loading ❤️
+
+Importance to Nadya:
+Cannot be calculated.
+
+Status:
+
+Aimes is one of a kind.
+
+Preparing a special message...
+
+`;
+
+let i=0;
+
+
+function typing(){
+
+if(i < text.length){
+
+document.getElementById("message").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typing,40);
+
+}
+
+}
+
+
+typing();
+
+
+
+function openLove(){
+
+document.getElementById("secret").style.display="block";
+
+}
+
+
+
+function createHeart(){
+
+let heart=document.createElement("div");
+
+heart.className="floating";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+
+
+document.body.appendChild(heart);
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},6000);
+
+}
+
+
+setInterval(createHeart,500);
+
+
+</script>
+
+
+</body>
+</html>
